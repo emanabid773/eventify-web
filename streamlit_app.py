@@ -179,7 +179,7 @@ if st.session_state.portal == "user":
     if st.button("Back to portal selection"):
         st.session_state.portal = None
         if st.session_state.portal == "user_logged_in":
-    st.sidebar.header("🎟️ Eventify User")
+            st.sidebar.header("🎟️ Eventify User")
     st.sidebar.write(f"Hello, {st.session_state.user_name}!")
     user_page = st.sidebar.radio("Navigation", ["Browse events", "My bookings"])
     if st.sidebar.button("Log out"):
